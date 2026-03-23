@@ -1,0 +1,149 @@
+[
+  {
+    "id": "e56bb2fc",
+    "date": "2026-02-03",
+    "inputs": {
+      "from_loc": "Doddanapudi, Kalla, West Godavari",
+      "to_loc": "Kalla, West Godavari, Andhra Pradesh",
+      "date": "2026-02-03",
+      "time": "09:00"
+    },
+    "prediction": {
+      "vehicle_count": 23,
+      "traffic_level": "Medium",
+      "distance_km": 3.3,
+      "estimated_duration_min": 4.0,
+      "weather_condition": "Cloudy",
+      "temperature": 31.5,
+      "route_from": "Doddanapudi, Kalla, West Godavari",
+      "route_to": "Kalla, West Godavari, Andhra Pradesh"
+    },
+    "created_at": "2026-02-02T13:21:30.878554"
+  },
+  {
+    "id": "a8ccb8f4",
+    "date": "2026-02-11",
+    "inputs": {
+      "from_loc": "Tuni, Kakinada, Andhra Pradesh",
+      "to_loc": "Bhimavaram, West Godavari, Andhra Pradesh",
+      "date": "2026-02-11",
+      "time": "15:00"
+    },
+    "prediction": {
+      "vehicle_count": 29,
+      "traffic_level": "Medium",
+      "distance_km": 188.2,
+      "estimated_duration_min": 164.0,
+      "weather_condition": "Clear",
+      "temperature": 20.0,
+      "route_from": "Tuni, Kakinada, Andhra Pradesh",
+      "route_to": "Bhimavaram, West Godavari, Andhra Pradesh"
+    },
+    "created_at": "2026-02-02T13:04:52.578745"
+  },
+  {
+    "id": "6cf0ced7",
+    "date": "2026-02-02",
+    "inputs": {
+      "from_loc": "london",
+      "to_loc": "Manchester ",
+      "date": "2026-02-02",
+      "time": "14:00"
+    },
+    "prediction": {
+      "vehicle_count": 30,
+      "traffic_level": "High",
+      "distance_km": 320.2,
+      "estimated_duration_min": 292.0,
+      "weather_condition": "Clear",
+      "temperature": 10.1,
+      "route_from": "london",
+      "route_to": "Manchester "
+    },
+    "created_at": "2026-02-01T00:08:23.656038"
+  },
+  {
+    "id": "ede6ed12",
+    "date": "2026-02-02",
+    "inputs": {
+      "from_loc": "mumbai",
+      "to_loc": "pune",
+      "date": "2026-02-02",
+      "time": "18:00"
+    },
+    "prediction": {
+      "vehicle_count": 27,
+      "traffic_level": "Medium",
+      "distance_km": 149.1,
+      "estimated_duration_min": 143.0,
+      "weather_condition": "Cloudy",
+      "temperature": 25.1,
+      "route_from": "mumbai",
+      "route_to": "pune"
+    },
+    "created_at": "2026-02-01T00:07:47.053864"
+  },
+  {
+    "id": "a89cefa1",
+    "date": "2026-02-01",
+    "inputs": {
+      "from_loc": "\tLos Angeles",
+      "to_loc": "\tSan Francisco",
+      "date": "2026-02-01",
+      "time": "03:00"
+    },
+    "prediction": {
+      "vehicle_count": 15,
+      "traffic_level": "Low",
+      "distance_km": 612.5,
+      "estimated_duration_min": 425.0,
+      "weather_condition": "Cloudy",
+      "temperature": 28.7,
+      "route_from": "\tLos Angeles",
+      "route_to": "\tSan Francisco"
+    },
+    "created_at": "2026-02-01T00:06:52.932184"
+  },
+  {
+    "id": "06a36b6b",
+    "date": "2026-02-01",
+    "inputs": {
+      "from_loc": "new york",
+      "to_loc": "baston",
+      "date": "2026-02-01",
+      "time": "08:00"
+    },
+    "prediction": {
+      "vehicle_count": 14,
+      "traffic_level": "Low",
+      "distance_km": 2306.4,
+      "estimated_duration_min": 1773.0,
+      "weather_condition": "Cloudy",
+      "temperature": -5.7,
+      "route_from": "new york",
+      "route_to": "baston"
+    },
+    "created_at": "2026-02-01T00:05:56.721751"
+  },
+  {
+    "id": "47e72554",
+    "date": "2026-01-13",
+    "inputs": {
+      "from_loc": "samalkota",
+      "to_loc": "Bhimavaram",
+      "date": "2026-01-13",
+      "time": "11:00"
+    },
+    "prediction": {
+      "vehicle_count": 0,
+      "traffic_level": "Low",
+      "distance_km": 137.5,
+      "estimated_duration_min": 113.0,
+      "weather_condition": "Unknown",
+      "temperature": 0.0,
+      "route_from": "samalkota",
+      "route_to": "Bhimavaram"
+    },
+    "created_at": "2026-01-31T23:45:46.919850"
+  }
+]
